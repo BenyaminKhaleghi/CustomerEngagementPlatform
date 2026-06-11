@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "eUYESNvYRZo=",
+  "success": true,
+  "projectFilePath": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Benny\\.nuget\\packages\\mediatr\\8.1.0\\mediatr.8.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

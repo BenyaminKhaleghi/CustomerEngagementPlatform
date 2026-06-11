@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "CPsgxjVY3Oo=",
+  "success": true,
+  "projectFilePath": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Benny\\.nuget\\packages\\mediatr\\8.1.0\\mediatr.8.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
