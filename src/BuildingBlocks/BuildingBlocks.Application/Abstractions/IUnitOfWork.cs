@@ -6,7 +6,9 @@ using System.Threading.Tasks;
 
 namespace BuildingBlocks.Application.Abstractions
 {
-    internal class IUnitOfWork
+    public interface IUnitOfWork
     {
+        Task<int> SaveChangesAsync(
+            CancellationToken cancellationToken = default);
     }
 }

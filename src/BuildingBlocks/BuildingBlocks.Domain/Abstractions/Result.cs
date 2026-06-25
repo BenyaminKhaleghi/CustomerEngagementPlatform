@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BuildingBlocks.Application.Common
+namespace BuildingBlocks.Domain.Abstractions
 {
     public class Result
     {
@@ -51,6 +51,20 @@ namespace BuildingBlocks.Application.Common
                 ? _value!
                 : throw new InvalidOperationException(
                     "Cannot access value of failure result.");
+        public static Result<T> Create<T>(T? value)
+        {
+            return value is null
+                ? Result<T>.Failure(Error.None)
+                : Result<T>.Success(value);
+        }
+        public static Result<T> Success<T>(T value)
+        {
+            return Result<T>.Success(value);
+        }
+        public static implicit operator Result<T>(T value)
+        {
+            return Success(value);
+        }
 
         public static Result<T> Success(T value)
             => new(value);

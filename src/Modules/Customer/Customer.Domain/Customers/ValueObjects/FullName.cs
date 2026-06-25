@@ -1,4 +1,5 @@
 ﻿using BuildingBlocks.Domain.Abstractions;
+using Customer.Domain.Customers.Errors;
 
 namespace Customer.Domain.Customers.ValueObjects
 {
@@ -11,11 +12,14 @@ namespace Customer.Domain.Customers.ValueObjects
             FirstName = firstName;
             LastName = lastName;
         }
-        public static FullName Create(string firstName, string lastName)
+        public static Result<FullName> Create(string firstName, string lastName)
         {
-            if (firstName == null) throw new ArgumentNullException("First name is required.");
-            if (lastName == null) throw new ArgumentNullException("Last name is required.");
-            return new FullName(firstName.Trim(), lastName.Trim());
+            if (firstName == null) 
+                return Result<FullName>.Failure(CustomerErrors.EmptyFirstName);
+            if (lastName == null) 
+                return Result<FullName>.Failure(CustomerErrors.EmptyLastName);
+
+            return Result<FullName>.Success(new FullName(firstName.Trim(), lastName.Trim()));
         }
         protected override IEnumerable<object?> GetEqualityComponents()
         {

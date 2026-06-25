@@ -8,6 +8,6 @@ using System.Threading.Tasks;
 namespace Customer.Domain.Customers.Events
 {
     public sealed record CustomerCreatedDomainEvent(
-        Guid CustomerId)
+        CustomerId CustomerId)
         : DomainEvent;
 }

@@ -54,9 +54,25 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Castle.Core": {
+              "target": "Package",
+              "version": "[5.2.1, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
             "MediatR": {
               "target": "Package",
               "version": "[8.1.0, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
             }
           },
           "imports": [

@@ -1,4 +1,4 @@
-﻿using BuildingBlocks.Application.Common;
+﻿using BuildingBlocks.Domain.Abstractions;
 using MediatR;
 using System;
 using System.Collections.Generic;

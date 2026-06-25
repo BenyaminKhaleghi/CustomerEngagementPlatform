@@ -1,26 +1,41 @@
 ﻿using BuildingBlocks.Domain.Abstractions;
+using Customer.Domain.Customers.Errors;
 using System.Text.RegularExpressions;
 
 namespace Customer.Domain.Customers.ValueObjects
 {
     public sealed class Email : ValueObject
     {
+        private static readonly Regex EmailRegex =
+            new(
+                @"^[^@\s]+@[^@\s]+\.[^@\s]+$",
+                RegexOptions.Compiled);
+
         public string Value { get; }
+
         private Email(string value)
         {
             Value = value;
         }
-        public static Email Create(string value)
+
+        public static Result<Email> Create(string value)
         {
             if (string.IsNullOrWhiteSpace(value))
-                throw new ArgumentException("Email is required.");
+            {
+                return Result<Email>.Failure(
+                    CustomerErrors.InvalidEmail);
+            }
 
             value = value.Trim().ToLowerInvariant();
 
-            if (Regex.IsMatch(value, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
-                throw new ArgumentException("Invalid Email");
+            if (!EmailRegex.IsMatch(value))
+            {
+                return Result<Email>.Failure(
+                    CustomerErrors.InvalidEmail);
+            }
 
-            return new Email(value);
+            return Result<Email>.Success(
+                new Email(value));
         }
 
         protected override IEnumerable<object?> GetEqualityComponents()

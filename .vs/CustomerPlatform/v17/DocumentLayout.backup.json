@@ -3,72 +3,128 @@
   "WorkspaceRootPath": "D:\\CustomerPlatform\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\events\\customercreateddomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\events\\customercreateddomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{16D92DBB-1FE8-4F70-BA96-199DC3195570}|src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.persistence\\interceptors\\publishdomaineventsinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16D92DBB-1FE8-4F70-BA96-199DC3195570}|src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.persistence\\interceptors\\publishdomaineventsinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\events\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\events\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{16D92DBB-1FE8-4F70-BA96-199DC3195570}|src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.persistence\\buildingblocks.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{16D92DBB-1FE8-4F70-BA96-199DC3195570}|src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.persistence\\buildingblocks.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\events\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\events\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FD3BE5FA-26F4-4F65-86D9-F2C2B7455740}|src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.persistence\\customer.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FD3BE5FA-26F4-4F65-86D9-F2C2B7455740}|src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj|solutionrelative:src\\modules\\customer\\customer.persistence\\customer.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customer.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customer.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{E0A47A3E-0620-4AE9-8CCB-14FA72E65ED7}|src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.infrastructure\\events\\domaineventdispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A47A3E-0620-4AE9-8CCB-14FA72E65ED7}|src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.infrastructure\\events\\domaineventdispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\abstractions\\isoftdeletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\abstractions\\isoftdeletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\abstractions\\iauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\abstractions\\iauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\abstractions\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\abstractions\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\abstractions\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\abstractions\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\abstractions\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\abstractions\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E0A47A3E-0620-4AE9-8CCB-14FA72E65ED7}|src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.infrastructure\\buildingblocks.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E0A47A3E-0620-4AE9-8CCB-14FA72E65ED7}|src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.infrastructure\\buildingblocks.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\buildingblocks.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\buildingblocks.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\buildingblocks.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\buildingblocks.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.domain\\events\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5581BC85-4132-4433-91CC-44560CBF3017}|src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.domain\\events\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\abstractions\\messaging\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\abstractions\\messaging\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\abstractions\\idomaineventdispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\abstractions\\idomaineventdispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\abstractions\\messaging\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\abstractions\\messaging\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.application\\customer.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|solutionrelative:src\\modules\\customer\\customer.application\\customer.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\abstractions\\messaging\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\abstractions\\messaging\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|solutionrelative:src\\modules\\customer\\customer.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\abstractions\\messaging\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\abstractions\\messaging\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FD3BE5FA-26F4-4F65-86D9-F2C2B7455740}|src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.persistence\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD3BE5FA-26F4-4F65-86D9-F2C2B7455740}|src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj|solutionrelative:src\\modules\\customer\\customer.persistence\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\Event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\Event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\events\\customertaggeddomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\events\\customertaggeddomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\errors\\customererrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\errors\\customererrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\customertag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\customertag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\events\\customercreateddomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\events\\customercreateddomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\valueobjects\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\valueobjects\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\valueobjects\\fullname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\valueobjects\\fullname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD3BE5FA-26F4-4F65-86D9-F2C2B7455740}|src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.persistence\\customerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD3BE5FA-26F4-4F65-86D9-F2C2B7455740}|src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj|solutionrelative:src\\modules\\customer\\customer.persistence\\customerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.application\\customers\\commands\\createcustomercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|solutionrelative:src\\modules\\customer\\customer.application\\customers\\commands\\createcustomercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.application\\customers\\commands\\createcustomercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|solutionrelative:src\\modules\\customer\\customer.application\\customers\\commands\\createcustomercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.application\\customers\\commands\\createcustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|solutionrelative:src\\modules\\customer\\customer.application\\customers\\commands\\createcustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.domain\\customers\\customerid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E056BC-8733-4A00-9A95-7AE3B2CD258D}|src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj|solutionrelative:src\\modules\\customer\\customer.domain\\customers\\customerid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\applicationextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\applicationextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\behaviors\\performancebehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\behaviors\\performancebehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\behaviors\\loggingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\behaviors\\loggingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD3BE5FA-26F4-4F65-86D9-F2C2B7455740}|src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.persistence\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD3BE5FA-26F4-4F65-86D9-F2C2B7455740}|src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj|solutionrelative:src\\modules\\customer\\customer.persistence\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|d:\\customerplatform\\src\\modules\\customer\\customer.application\\customers\\contracts\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE02531-DD2B-464C-877A-A2FF7E0F8F8A}|src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj|solutionrelative:src\\modules\\customer\\customer.application\\customers\\contracts\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|d:\\customerplatform\\src\\buildingblocks\\buildingblocks.application\\abstractions\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{434F4BC3-2AFE-46C1-99A9-D9D2E6180A35}|src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj|solutionrelative:src\\buildingblocks\\buildingblocks.application\\abstractions\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -147,207 +203,376 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DomainEvent.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\DomainEvent.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\DomainEvent.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\DomainEvent.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\DomainEvent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-06T18:47:39.888Z"
+              "Title": "BuildingBlocks.Persistence.csproj",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-12T10:05:49.945Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CustomerCreatedDomainEvent.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerCreatedDomainEvent.cs",
-              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerCreatedDomainEvent.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerCreatedDomainEvent.cs",
-              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerCreatedDomainEvent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Title": "PublishDomainEventsInterceptor.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Persistence\\Interceptors\\PublishDomainEventsInterceptor.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Persistence\\Interceptors\\PublishDomainEventsInterceptor.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Persistence\\Interceptors\\PublishDomainEventsInterceptor.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Persistence\\Interceptors\\PublishDomainEventsInterceptor.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwD4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-06T17:43:23.288Z",
+              "WhenOpened": "2026-06-12T10:05:12.613Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ISoftDeletable.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\ISoftDeletable.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\ISoftDeletable.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\ISoftDeletable.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\ISoftDeletable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T11:11:05.289Z"
+              "Title": "BuildingBlocks.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\BuildingBlocks.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-12T09:43:08.551Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "IAuditableEntity.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\IAuditableEntity.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\IAuditableEntity.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\IAuditableEntity.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\IAuditableEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T11:08:37.336Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ValueObject.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\ValueObject.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\ValueObject.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\ValueObject.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\ValueObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T11:08:13.833Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AggregateRoot.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\AggregateRoot.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\AggregateRoot.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\AggregateRoot.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\AggregateRoot.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T11:07:42.056Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Entity.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\Entity.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\Entity.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\Entity.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Abstractions\\Entity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T11:07:10.399Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IDomainEvent.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\IDomainEvent.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\IDomainEvent.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\IDomainEvent.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\IDomainEvent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T11:03:32.671Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Customer.Domain.csproj",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj",
-              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj",
-              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj",
-              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customer.Domain.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-06T17:43:21.124Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Event.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\Event.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\Event.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\Event.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\Event.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T11:06:39.903Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "BuildingBlocks.Domain.csproj",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-05T11:04:01.787Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
               "Title": "BuildingBlocks.Application.csproj",
               "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj",
               "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj",
               "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj",
               "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-05T11:03:39.604Z"
+              "WhenOpened": "2026-06-11T13:52:45.246Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "IQueryHandler.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\IQueryHandler.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\IQueryHandler.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\IQueryHandler.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\IQueryHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T10:59:55.512Z"
+              "DocumentIndex": 2,
+              "Title": "Customer.Persistence.csproj",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Persistence\\Customer.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-12T09:46:31.773Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "IQuery.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\IQuery.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\IQuery.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\IQuery.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\IQuery.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "IDomainEvent.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\IDomainEvent.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\IDomainEvent.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\IDomainEvent.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Domain\\Events\\IDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T10:58:06.416Z"
+              "WhenOpened": "2026-06-12T09:48:29.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DomainEventDispatcher.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\Events\\DomainEventDispatcher.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\Events\\DomainEventDispatcher.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\Events\\DomainEventDispatcher.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Infrastructure\\Events\\DomainEventDispatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T09:40:03.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDomainEventDispatcher.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\IDomainEventDispatcher.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\IDomainEventDispatcher.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\IDomainEventDispatcher.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\IDomainEventDispatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T09:38:23.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.Application.csproj",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Application\\Customer.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T14:11:59.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Persistence\\Configurations\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Persistence\\Configurations\\CustomerConfiguration.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Persistence\\Configurations\\CustomerConfiguration.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Persistence\\Configurations\\CustomerConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:54:43.187Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "ICommandHandler.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\ICommandHandler.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\ICommandHandler.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\ICommandHandler.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\ICommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Customer.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Customer.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Customer.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Customer.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAiwHIAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T10:56:29.342Z"
+              "WhenOpened": "2026-06-11T12:34:53.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Application\\DependencyInjection.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T19:55:05.677Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "ICommand.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\ICommand.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\ICommand.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\ICommand.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\Messaging\\ICommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Title": "CustomerTaggedDomainEvent.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerTaggedDomainEvent.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerTaggedDomainEvent.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerTaggedDomainEvent.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerTaggedDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T10:49:35.222Z"
+              "WhenOpened": "2026-06-11T20:58:44.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerTag.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\CustomerTag.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\CustomerTag.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\CustomerTag.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\CustomerTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T20:54:33.776Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
-              "Title": "Result.cs",
-              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Common\\Result.cs",
-              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Common\\Result.cs",
-              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Common\\Result.cs",
-              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Common\\Result.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowDwAAAAFAAAAAAAAAA==",
+              "Title": "CustomerCreatedDomainEvent.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerCreatedDomainEvent.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerCreatedDomainEvent.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerCreatedDomainEvent.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Events\\CustomerCreatedDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T10:38:08.484Z"
+              "WhenOpened": "2026-06-11T20:52:58.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CustomerDbContext.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Persistence\\CustomerDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Persistence\\CustomerDbContext.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Persistence\\CustomerDbContext.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Persistence\\CustomerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:54:19.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerErrors.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Errors\\CustomerErrors.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Errors\\CustomerErrors.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\Errors\\CustomerErrors.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\Errors\\CustomerErrors.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwCoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:59:32.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateCustomerCommandHandler.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommandHandler.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommandHandler.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommandHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:53:03.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Email.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\Email.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\Email.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\Email.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\Email.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:23:41.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FullName.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\FullName.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\FullName.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\FullName.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\FullName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:23:53.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PhoneNumber.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\PhoneNumber.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\PhoneNumber.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\PhoneNumber.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\ValueObjects\\PhoneNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:25:25.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateCustomerCommandValidator.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommandValidator.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommandValidator.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:53:15.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateCustomerCommand.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommand.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommand.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommand.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Application\\Customers\\Commands\\CreateCustomerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T12:39:38.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomerId.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\CustomerId.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Domain\\Customers\\CustomerId.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Domain\\Customers\\CustomerId.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Domain\\Customers\\CustomerId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T20:09:31.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationExtension.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\ApplicationExtension.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\ApplicationExtension.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\ApplicationExtension.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\ApplicationExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:26:11.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PerformanceBehavior.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\PerformanceBehavior.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\PerformanceBehavior.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\PerformanceBehavior.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\PerformanceBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:22:24.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoggingBehavior.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\LoggingBehavior.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\LoggingBehavior.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\LoggingBehavior.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\LoggingBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:16:59.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\ValidationBehavior.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\ValidationBehavior.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Behaviors\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T15:10:03.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Persistence\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Persistence\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Persistence\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Persistence\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T14:55:08.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customers\\Contracts\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "src\\Modules\\Customer\\Customer.Application\\Customers\\Contracts\\ICustomerRepository.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\Modules\\Customer\\Customer.Application\\Customers\\Contracts\\ICustomerRepository.cs",
+              "RelativeToolTip": "src\\Modules\\Customer\\Customer.Application\\Customers\\Contracts\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T12:40:36.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\IUnitOfWork.cs",
+              "ToolTip": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\IUnitOfWork.cs",
+              "RelativeToolTip": "src\\BuildingBlocks\\BuildingBlocks.Application\\Abstractions\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:54:47.601Z"
             }
           ]
         }

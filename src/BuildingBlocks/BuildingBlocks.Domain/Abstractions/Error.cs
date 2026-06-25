@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BuildingBlocks.Application.Common
+namespace BuildingBlocks.Domain.Abstractions
 {
     public sealed record Error(string code, string description)
     {

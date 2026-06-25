@@ -54,9 +54,25 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Castle.Core": {
+              "target": "Package",
+              "version": "[5.2.1, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
             "MediatR": {
               "target": "Package",
               "version": "[8.1.0, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
             }
           },
           "imports": [
@@ -178,6 +194,12 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
+              "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj": {
+                "projectPath": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Application\\BuildingBlocks.Application.csproj"
+              },
+              "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj": {
+                "projectPath": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Domain\\BuildingBlocks.Domain.csproj"
+              },
               "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj": {
                 "projectPath": "D:\\CustomerPlatform\\src\\BuildingBlocks\\BuildingBlocks.Persistence\\BuildingBlocks.Persistence.csproj"
               }
@@ -199,6 +221,16 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -268,6 +300,16 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
